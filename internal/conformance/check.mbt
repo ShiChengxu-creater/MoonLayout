@@ -19,7 +19,7 @@ pub fn check(
       if part == "÷" {
         expected.push(offset)
       } else if part != "×" && !part.is_empty() {
-        let cp = @string.parse_int(part, base=16)
+        let cp = @string.parse_int("0x\{part}")
         builder.write_char(cp.unsafe_to_char())
         offset += if cp < 0x80 {
           1

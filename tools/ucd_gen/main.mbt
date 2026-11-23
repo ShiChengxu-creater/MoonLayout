@@ -35,9 +35,9 @@ fn parse_ucd(text : String, only~ : String = "") -> Array[Range] raise {
     if ends.length() > 2 {
       raise InvalidData("invalid range: \{body}")
     }
-    let lo = @string.parse_int(ends[0], base=16)
+    let lo = @string.parse_int("0x\{ends[0]}")
     let hi = if ends.length() == 2 {
-      @string.parse_int(ends[1], base=16)
+      @string.parse_int("0x\{ends[1]}")
     } else {
       lo
     }
