@@ -1,10 +1,11 @@
 # Changelog
 
-## 0.2.2
+## 0.2.2 — published 2026-12-29
 
 - Parse Unicode code points in the generator and conformance checks using a hexadecimal prefix, which works across the supported compiler versions.
 - Regenerate interface files with MoonBit 1.0 RC3. The generator changed the header comment in each file.
 - See [release notes](docs/RELEASE_0.2.2.md) for the toolchain and verification commands.
+- Verified a fresh Mooncakes installation on native, wasm-gc and JavaScript.
 
 ## 0.2.1 — published 2026-11-14
 

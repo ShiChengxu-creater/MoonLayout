@@ -9,3 +9,9 @@
 ```sh
 python scripts/verify_published.py --version 0.2.2 --out docs/evidence/registry-0.2.2.json
 ```
+
+## 发布与复验
+
+MoonLayout 0.2.2 于 2026-12-29 20:22（北京时间）发布。标签 `v0.2.2` 对应发布源码，发布前 CI 已通过。[Mooncakes](https://mooncakes.io/docs/ShiChengxu/moonlayout@0.2.2) · [源码提交](https://github.com/ShiChengxu-creater/MoonLayout/commit/593966bf9a5599a1e4199582667b6fd37d79e46a) · [CI](https://github.com/ShiChengxu-creater/MoonLayout/actions/runs/52518508980)
+
+Mooncakes 上的 ZIP SHA-256 与本地发布包一致。从注册表独立安装后，native、wasm-gc、JS 均通过严格检查、构建和公开 API 测试，每个后端为 1/1。[发布元数据](evidence/release-0.2.2.json) · [注册表复验](evidence/registry-0.2.2.json)

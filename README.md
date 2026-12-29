@@ -1,6 +1,6 @@
 # MoonLayout
 
-纯 MoonBit 的 Unicode 段落布局库，包含最优换行、英文 Liang 连字符、BiDi／归一化集成，支持 native、wasm-gc、JavaScript。版本 `0.2.2` 适配 MoonBit 1.0 RC3。详见 [0.2.2 版本说明](docs/RELEASE_0.2.2.md)。
+纯 MoonBit 的 Unicode 段落布局库，包含最优换行、英文 Liang 连字符、BiDi／归一化集成，支持 native、wasm-gc、JavaScript。[0.2.2](https://mooncakes.io/docs/ShiChengxu/moonlayout@0.2.2) 已发布，支持 MoonBit 1.0 RC3。发布证据和注册表复验结果见 [0.2.2 发布记录](docs/RELEASE_0.2.2.md)。
 
 ## 工具链兼容性
 
